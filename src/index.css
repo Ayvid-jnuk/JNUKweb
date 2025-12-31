@@ -6,6 +6,7 @@ body {
   margin: 0;
   padding: 0;
   overflow-x: hidden;
+  font-family: 'Inter', sans-serif;
 }
 
 #root {
@@ -13,3 +14,12 @@ body {
   max-width: none;
   padding: 0;
 }
+
+h1, h2, h3, h4 {
+  line-height: 1.2;
+}
+
+p {
+  line-height: 1.7;
+}
+
